@@ -1,0 +1,4 @@
+com/example/backend/controller/TaskController.class
+com/example/backend/entity/Task.class
+com/example/backend/repository/TaskRepository.class
+com/example/backend/BackendApplication.class
